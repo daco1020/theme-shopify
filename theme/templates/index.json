@@ -6,21 +6,21 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Image banner",
+            "heading": "Nude Product Inspired",
             "heading_size": "h0"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text": "Theme custom inspirado en una ficha de producto editorial tipo Nude Project.",
             "text_style": "body"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
+            "button_label_1": "Ver productos",
             "button_link_1": "shopify://collections/all",
             "button_style_secondary_1": true,
             "button_label_2": "",
@@ -35,12 +35,12 @@
         "button"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
+        "image_overlay_opacity": 15,
         "image_height": "large",
         "desktop_content_position": "bottom-center",
         "show_text_box": false,
         "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
+        "color_scheme": "scheme-4",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
         "show_text_below": false
@@ -52,14 +52,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Talk about your brand",
+            "heading": "Producto primero. Compra clara. Visuales grandes.",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+            "text": "<p>Este home confirma que instalaste la version custom. La transformacion principal esta en la plantilla de producto: galeria editorial, panel sticky, variantes limpias y acordeones de informacion.<\/p>"
           }
         }
       },
@@ -77,7 +77,7 @@
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured products",
+        "title": "Drop destacado",
         "heading_size": "h2",
         "collection": "all",
         "products_to_show": 8,
@@ -151,8 +151,8 @@
         "column1": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "title": "Layout editorial",
+            "text": "<p>Imagenes grandes y ficha de compra fija para prendas de moda, drops y capsulas.<\/p>",
             "link_label": "",
             "link": ""
           }
@@ -160,8 +160,8 @@
         "column2": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "title": "Listo para Shopify",
+            "text": "<p>Construido sobre Dawn para mantener carrito, checkout, variantes y editor visual.<\/p>",
             "link_label": "",
             "link": ""
           }
@@ -169,8 +169,8 @@
         "column3": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "title": "Editable",
+            "text": "<p>Textos, politicas, productos y colecciones se cambian desde el editor del tema.<\/p>",
             "link_label": "",
             "link": ""
           }
